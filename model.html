@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ход матча: Авангард — Адмирал</title>
+<style>
+  :root { --ink:#1c2430; --muted:#5d6b7a; --line:#e2ddd4; --paper:#f6f3ed; --card:#fff; --navy:#163a66; --gold:#8a6a22; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 "Segoe UI", sans-serif; }
+  .page { width: min(920px, calc(100% - 28px)); margin: 0 auto; padding: 28px 0 48px; }
+  h1 { margin: 0; font-size: 32px; letter-spacing: -0.03em; }
+  .kicker { color: var(--gold); letter-spacing: .14em; text-transform: uppercase; font-size: 12px; margin: 0 0 6px; }
+  .muted, .note { color: var(--muted); }
+  .note { font-size: 12px; }
+  a { color: var(--navy); }
+  h2 { font-size: 20px; margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--navy); }
+  h3 { font-size: 15px; margin: 0 0 8px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .score { font-size: 42px; letter-spacing: -0.04em; margin: 8px 0; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+  .kpi b { display: block; font-size: 22px; }
+  .kpi span { color: var(--muted); font-size: 12px; }
+  ol { margin: 8px 0 0; padding-left: 18px; }
+  li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 6px 7px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { color: var(--muted); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+  td.name, th.name { text-align: left; white-space: normal; }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <p class="kicker">Модель · ход шестидесяти минут</p>
+    <h1>Ход матча: Авангард — Адмирал</h1>
+    <p class="muted"><a href="index.html">Досье</a> · <a href="forecast.html">Прогноз без счёта на табло</a></p>
+  </header>
+  
+  <section class="card" style="margin-top:16px">
+    <p class="muted">18 ноября 2026, 16:30 мск · Омск</p>
+    <div class="score">2,79 : 2,50</div>
+    <p>Ожидаемые голы, если темп зависит от счёта. Рядом независимый прогноз: 2,58 : 2,46.</p>
+    <div class="grid">
+      <section class='card kpi'><b>45%</b><span>«Авангард» берёт основное время</span></section>
+      <section class='card kpi'><b>21%</b><span>овертайм или буллиты</span></section>
+      <section class='card kpi'><b>33%</b><span>«Адмирал» берёт основное время</span></section>
+    </div>
+  </section>
+  <section class="card" style="margin-top:12px">
+    <ol><li>Пока счёт равный, темп берётся из прогноза на этот матч: «Авангард» 2,58 гола за 60 минут, «Адмирал» 2,46. Как только «Адмирал» выходит вперёд или отстаёт, эти числа умножаются на множители состояния.</li><li>В этом сезоне впереди «Адмирал» пропускает в 1,51 раза чаще, чем при ничьей, и забивает в 1,04 раза. На лидерство есть 6,58 часа. В цепь идут 1,32 и 1,03: сырое подтянуто к 1 с весом 4 часов. В прошлом сезоне пропущенные впереди были в 0,91 раза от ничьей, тот сезон в расчёт темпа не входит.</li><li>Цепь ждёт 2,79:2,50. Основное время: «Авангард» 45%, «Адмирал» 33%, овертайм или буллиты 21%. Победа «Адмирал» в этой цепи 33%, в независимом прогнозе 39%. Из 60 минут «Адмирал» проводит 22,2 при ничьей, 16,9 впереди и 21,0 сзади.</li></ol>
+  </section>
+  <h2>Насколько счёт меняет темп</h2>
+  <p class="note">Единица — тот же темп, что при ничьей. «Сырое» делит голы за 60 минут в этом состоянии на голы при ничьей. «В цепи» подтягивает сырое к 1 с весом 4 часов. Время — часы «Адмирала» в этом состоянии.</p>
+  <section class='card'><table><thead><tr><th class='name'>Сезон</th><th class='name'>Счёт</th><th>Часы</th><th>Забитые</th><th>Пропущенные</th><th>Сырое, заб.</th><th>Сырое, проп.</th><th>В цепи, заб.</th><th>В цепи, проп.</th></tr></thead><tbody><tr><td class='name'>Этот сезон</td><td class='name'>Ничья</td><td>11,04</td><td>2,63</td><td>2,72</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class='name'>Этот сезон</td><td class='name'>Впереди</td><td>6,58</td><td>2,74</td><td>4,10</td><td>1,04</td><td>1,51</td><td>1,03</td><td>1,32</td></tr><tr><td class='name'>Этот сезон</td><td class='name'>Сзади</td><td>8,74</td><td>2,75</td><td>2,63</td><td>1,04</td><td>0,97</td><td>1,03</td><td>0,98</td></tr><tr><td class='name'>Прошлый сезон</td><td class='name'>Ничья</td><td>24,47</td><td>2,21</td><td>3,23</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class='name'>Прошлый сезон</td><td class='name'>Впереди</td><td>18,98</td><td>2,58</td><td>2,95</td><td>1,17</td><td>0,91</td><td>—</td><td>—</td></tr><tr><td class='name'>Прошлый сезон</td><td class='name'>Сзади</td><td>25,62</td><td>2,26</td><td>2,89</td><td>1,03</td><td>0,89</td><td>—</td><td>—</td></tr></tbody></table></section>
+  <h2>Две модели одного матча</h2>
+  <p class="note">Обе играют 60 минут и при ничьей делят очки пополам. Независимая модель не знает, кто впереди. Цепь каждую секунду смотрит на разницу шайб «Адмирала».</p>
+  <section class='card'><table><thead><tr><th class='name'></th><th>Независимые голы</th><th>Цепь по счёту</th></tr></thead><tbody><tr><td class='name'>Ожидаемые голы</td><td>2,58 : 2,46</td><td>2,79 : 2,50</td></tr><tr><td class='name'>Победа «Авангард»</td><td>43%</td><td>45%</td></tr><tr><td class='name'>Овертайм или буллиты</td><td>18%</td><td>21%</td></tr><tr><td class='name'>Победа «Адмирал»</td><td>39%</td><td>33%</td></tr><tr><td class='name'>Очки хозяев</td><td>1,04</td><td>1,12</td></tr><tr><td class='name'>Очки гостей</td><td>0,96</td><td>0,88</td></tr></tbody></table></section>
+  <h2>Какие счета ставит цепь</h2>
+  <section class='card'><table><thead><tr><th>Счёт, 60 минут</th><th>Вероятность</th></tr></thead><tbody><tr><td>2:2</td><td>7%</td></tr><tr><td>3:2</td><td>6%</td></tr><tr><td>3:3</td><td>6%</td></tr><tr><td>2:1</td><td>5%</td></tr><tr><td>2:3</td><td>5%</td></tr></tbody></table></section>
+  <h2>Как это устроено</h2>
+  <p class="note">Состояние — пара голов. За секунду «Адмирал» забивает с вероятностью своего темпа, соперник со своего, оба сразу почти никогда. На 8 голах дальнейший гол остаётся в той же клетке: выше восьмого счёта модель не различает. Множители считаются только по «Адмиралу». У соперника своего лидерства в данных цепи нет: когда «Адмирал» сзади, для соперника это как раз время впереди, но его личный темп мы не подставляем. Состав, вратарь и большинство по-прежнему не входят. Проверка без множителей, все темпы равны ничьей, даёт 2,58:2,45 и победы 43% / 39%. Это должно быть близко к независимой модели.</p>
+
+</div>
+</body>
+</html>
